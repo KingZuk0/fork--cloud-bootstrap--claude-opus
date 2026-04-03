@@ -1,2 +1,2 @@
 def get_message() -> str:
-    return "hello"
+    return "hello from hive cloud"
